@@ -5,14 +5,14 @@
 # Input Data Paths
 # ----------------
 input:
-  # GTDB taxonomy files
+  # GTDB taxonomy files (from centralized metadata directory)
   gtdb:
-    archaea: "../gtdb_parse/metadata/ar53_taxonomy.tsv"
-    bacteria: "../gtdb_parse/metadata/bac120_taxonomy.tsv"
-  
-  # NCBI assembly summary file
+    archaea: "../../metadata/gtdb/ar53_taxonomy.tsv"
+    bacteria: "../../metadata/gtdb/bac120_taxonomy.tsv"
+
+  # NCBI assembly summary file (from centralized metadata directory)
   ncbi:
-    assembly_summary: "../old_pipeline/ncbi_parse_old/metadata/assembly_summary_genbank.txt"
+    assembly_summary: "../../metadata/ncbi/assembly_summary_genbank.txt"
 
 # Output Directories
 # ------------------
